@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there 👋, I'm Aman Raj
 
-<!--
-**AmanRaj970/AmanRaj970** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Second-year IT Student**  
+🌱 Currently learning **DSA in Java**  
+💻 Skilled in **Frontend Development:** HTML, CSS, JavaScript, React  
+💡 Also familiar with **C** and **Python**  
+🔍 Passionate about solving real-world problems
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I'm an enthusiastic IT student who loves exploring new technologies and applying them to solve everyday challenges. Whether it's building user-friendly web interfaces or diving deep into algorithms, I enjoy bringing ideas to life through code.
+
+---
+
+## 🛠️ Skills
+
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Programming:** Java (DSA), C, Python
+
+---
+
+## 🌟 Featured Project
+
+*I'm currently working on something exciting! Stay tuned for updates here soon.*
+
+---
+
+## 🏏 Hobbies & Interests
+
+- Cricket  
+- Carrom  
+- Watching MMA
+
+---
+
+## 📫 Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/amanrajsaw)
+
+---
+
+*Let's build something amazing together!*
