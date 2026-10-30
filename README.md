@@ -1,8 +1,8 @@
 # Hi there 👋, I'm Aman Raj
 
-🎓 **Second-year IT Student**  
+🎓 **Third-year IT Student**  
 🌱 Currently learning **DSA in Java**  
-💻 Skilled in **Frontend Development:** HTML, CSS, JavaScript, React  
+💻 Skilled in **Frontend Development:** HTML, CSS, JavaScript, React and Learning Backend 
 💡 Also familiar with **C** and **Python**  
 🔍 Passionate about solving real-world problems
 
